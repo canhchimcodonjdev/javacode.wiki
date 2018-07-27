@@ -1,1 +1,1 @@
-Welcome to the javacode wiki!
+Chào đón đến với dự án javacode, nơi tích cóp hướng dẫn, những đoạn code đơn giản và hiệu quả
