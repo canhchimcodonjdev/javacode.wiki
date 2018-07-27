@@ -7,9 +7,7 @@ Trong phạm vi sử dụng 2 web browser firefox và chrome
 `FirefoxDriver ffdriver = new FirefoxDriver();`
 ### 
 `String firefoxbinary = "/path/to/firefox binary"
-### 
  String fireprofile= "/path/to/firefox profile"
-### 
  FirefoxDriver ffdriver = new FirefoxDriver(new FirefoxBinary(new File(firefoxbinary )),new FirefoxProfile(new File(fireprofile)));
 `
 ### 1.2 Cần xem xét phiên bản chrome để chọn chromedriver hợp lí
