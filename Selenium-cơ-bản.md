@@ -14,7 +14,7 @@ FirefoxDriver ffdriver = new FirefoxDriver(new FirefoxBinary(new File(firefoxbin
 ```
 ### 1.2 Cần xem xét phiên bản chrome để chọn chromedriver hợp lí
 
-##2. Truy cập đường link
-##3. Duyệt tìm dữ liệu
-##4. Xử lí form
-##5. Đóng trình duyệt web
+## 2. Truy cập đường link
+## 3. Duyệt tìm dữ liệu
+## 4. Xử lí form
+## 5. Đóng trình duyệt web
